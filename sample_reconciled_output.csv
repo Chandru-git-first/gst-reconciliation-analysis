@@ -1,0 +1,11 @@
+Vendor,Invoice_Number,Ticket_PNR,Transaction_Date,Total_GST,Total_Amount,Invoice_Status,Booking_Status
+Air India,ARI2024A0142,PNR83920,2024-02-11,18420,196500,Not received,No invoice to check
+Air India,ARI2024A0198,PNR83944,2024-03-02,15890,169800,Not received,No invoice to check
+Air India,ARI2024A0231,PNR84012,2024-03-19,9720,103900,Not received,No invoice to check
+IndiGo,IND2024B0087,PNR84055,2024-01-28,4210,44900,Invoice received,Booking matched
+IndiGo,IND2024B0091,PNR84061,2024-02-05,3980,42500,Invoice received,Booking matched
+Vistara,VIS2024C0022,PNR84102,2024-02-18,2150,22900,Invoice received,Booking not matched
+SpiceJet,SPJ2024D0011,PNR84140,2024-03-05,1870,19950,Not received,No invoice to check
+Air India,ARI2024A0264,PNR84177,2024-04-02,7340,78300,Not received,No invoice to check
+IndiGo,IND2024B0103,PNR84203,2024-04-15,3560,37900,Invoice received,Booking matched
+Vistara,VIS2024C0035,PNR84240,2024-05-01,2890,30800,Invoice received,Booking matched
